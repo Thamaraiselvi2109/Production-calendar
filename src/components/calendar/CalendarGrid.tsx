@@ -1,13 +1,9 @@
 import { moveOrder } from "../../redux/slices/orderSlice";
 import { monthGrid } from "../../utils/date";
 import DayCell from "./DayCell";
-import { DndContext, useDraggable, type DragEndEvent } from "@dnd-kit/core";
+import { DndContext, type DragEndEvent } from "@dnd-kit/core";
 import { useDispatch, useSelector } from "react-redux";
 
-function DraggableOrder({ id, children }:{id:string; children:React.ReactNode}) {
-  const {setNodeRef, attributes, listeners} = useDraggable({ id });
-  return <div ref={setNodeRef} {...listeners} {...attributes}>{children}</div>;
-}
 
 export default function CalendarGrid(){
   const month = useSelector((s:any)=>s.filters.monthCursor);

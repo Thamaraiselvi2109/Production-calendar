@@ -1,5 +1,4 @@
 import { useDispatch, useSelector } from "react-redux";
-import { v4 as uuid } from "uuid";
 import { useMemo, useState } from "react";
 import { selectConflicts } from "./redux/selectors";
 import { closeCreate } from "./redux/slices/uiSlice";
